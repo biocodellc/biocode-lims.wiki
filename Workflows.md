@@ -11,8 +11,7 @@ taken by the assembly module to aid in the assembly and analysis of your
 sequences, so it is important that they are set up correctly. The
 diagram below describes an example workflow.
 
-![][1]
-
+![](http://software.mooreabiocode.org/images/a/ae/Workflow.png)
 You should note the following points:
 
 -   One extraction can belong to many workflows (as extractions are
