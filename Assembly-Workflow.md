@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Assembly_workflow.png)
