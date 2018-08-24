@@ -71,7 +71,7 @@ the community, you can email <support@mooreabiocode.org>
   * [Generating Reports Charts](Reporting) - Tabular reports and charts can be generated from field and lab data.
 
 # Submission
-  * [Preparing your documents for submission)(Preparing-your-documents-for-submission)- Make sure your sequences are correctly annotated.
+  * [Preparing your documents for submission](Preparing-your-documents-for-submission) - Make sure your sequences are correctly annotated.
   * [Genbank submission](Genbank-submission) - Submit your sequences.
   * [Mark as submitted](Mark-as-submitted)  - Mark your sequences as being submitted in the LIMS.
 
