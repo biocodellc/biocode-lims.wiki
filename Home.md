@@ -19,12 +19,14 @@ the community, you can email <support@mooreabiocode.org>
   [introduction video]: http://assets.geneious.com/demonstrations/biocode.html
 
 # Downloading
+
 By downloading and installing these plugins, you agree to the [terms of use](terms-of-use).  Additional information on downloading and setting up the LIMS plugin can be found [here](download-info).
 
-All releases of the LIMS plugin can be downloaded from: 
-<font size="5">[The Biocode LIMS GitHub]</font>
-**For the Genbank Submission Plugin, please visit**
-<font size="5">[The Geneious Website]</font>
+  * All releases of the LIMS plugin can be downloaded from:  [The Biocode LIMS GitHub]
+  * For the Genbank Submission Plugin, please visit [The Geneious Website]
+
+  [The Biocode LIMS GitHub]: https://github.com/biocodellc/biocode-lims/releases
+  [The Geneious Website]: http://www.geneious.com/plugins
 
 
 # LIMS
