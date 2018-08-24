@@ -11,7 +11,6 @@ Welcome to the home of the Moorea Biocode LIMS (Laboratory Information Managemen
 1. [LIMS Plugin Release Instructions](https://github.com/biocodellc/biocode-lims/wiki#lims-plugin-release-instructions)
 1. [LIMS Server](https://github.com/biocodellc/biocode-lims/wiki#lims-server)
 
-
 # Downloading
 
 By downloading and installing these plugins, you agree to the [terms of use](terms-of-use).  Additional information on downloading and setting up the LIMS plugin can be found [here](download-info).
@@ -22,26 +21,14 @@ By downloading and installing these plugins, you agree to the [terms of use](ter
   [The Biocode LIMS GitHub]: https://github.com/biocodellc/biocode-lims/releases
   [The Geneious Website]: http://www.geneious.com/plugins
 
-
 # Getting Help
-The Biocode plugins are complex, and while learning how to use them can
-seem like a daunting task, help is available. Your first port of call
-should be the [introduction video], which walks you through the plugins.
-You can find a more detailed reference in the manual (available on the
-right of this page), and a list of frequently asked questions below.
+The Biocode plugins are complex, and while learning how to use them can seem like a daunting task, help is available. Your first port of call should be the [introduction video], which walks you through the plugins. You can find a more detailed reference in the manual (available on the right of this page), and a list of frequently asked questions below.
 
-A user community, and technical support is available from
-<http://connect.barcodeoflife.org/group/lims>
+A user community, and technical support is available from <http://connect.barcodeoflife.org/group/lims>.  Here, you can engage with the wider community, get help from experienced users, and make suggestions about how to improve the plugins.
 
-Here, you can engage with the wider community, get help from experienced
-users, and make suggestions about how to improve the plugins.
-
-If you have and questions or suggestions that you don't want to post to
-the community, you can email <support@mooreabiocode.org>
+If you have and questions or suggestions that you don't want to post to the community, you can email <support@mooreabiocode.org>
 
   [introduction video]: http://assets.geneious.com/demonstrations/biocode.html
-
-
 
 # LIMS
   * [Key Concepts](Key-Concepts) - Key concepts that you need to know before using the biocode plugin.
