@@ -72,6 +72,7 @@ the community, you can email <support@mooreabiocode.org>
 
 # Submission
   * [Preparing your documents for submission)(Preparing-your-documents-for-submission)
+  * [Genbank submission](Genbank-submission)
 
 # LIMS Plugin Release Instructions
 Instructions for developers working on release targets for the LIMS plugin are contained in a [release checklist](Release-Checklist).
