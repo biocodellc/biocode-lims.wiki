@@ -16,7 +16,7 @@ This will be the new home for content currently hosted at software.mooreabiocode
   * [Importing Trace Data](Importing-Trace-Data) - How to get your trace data into Geneious.
   * [Binning](Binning) - Group your traces/contigs based on overall quality to speed up the assembly workflow, and quickly identify problem sequences.
   * [Trimming](Trimming) - Trim low quality data and primers from the ends of your sequences.
-  * [Mark as Pass/Fail](Mark-as-Pass/Fail) - Mark sequences as having passed or failed in the LIMS
+  * [Mark as Pass/Fail](Mark-as-Pass-Fail) - Mark sequences as having passed or failed in the LIMS
   * [Assembly] - Assembling the prepared reads into contigs.
 
 # Other
