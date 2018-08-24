@@ -36,5 +36,5 @@ the community, you can email <support@mooreabiocode.org>
   * [Mark as Pass/Fail](Mark-as-Pass-Fail) - Mark sequences as having passed or failed in the LIMS
   * [Assembly] - Assembling the prepared reads into contigs.
 
-# Other
+# Developer/Release Instructions
   * [Release Checklist](Release-Checklist)
