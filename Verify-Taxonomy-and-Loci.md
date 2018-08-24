@@ -52,4 +52,9 @@ Columns
 -   **Hit Definition:** The definition of the top hit returned from
     BLAST with matching keywords highlighted.
 -   **Hit Length:** Length of the hit alignment from BLAST, highlighted
-    according to binning parameters (red, orange or green
+    according to binning parameters (red, orange or green*
+-   **Hit Identity:** Identity of of the hit alignment from BLAST, highlighted according to binning parameters (red, orange or green)
+-   **Assembly Bin:** The bin that was assigned to the contig according to the previously mentioned binning parameters.
+
+
+You can sort by any of the columns as usual and rearrange/resize them.
