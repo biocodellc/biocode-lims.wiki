@@ -5,6 +5,10 @@ Welcome to the home of the Moorea Biocode LIMS (Laboratory Information Managemen
 1. [Getting Help](https://github.com/biocodellc/biocode-lims/wiki#getting-help)
 1. [LIMS](https://github.com/biocodellc/biocode-lims/wiki#lims)
 1. [Assembly](https://github.com/biocodellc/biocode-lims/wiki#assembly)
+1. [Analysis](https://github.com/biocodellc/biocode-lims/wiki#analysis)
+1. [Reporting](https://github.com/biocodellc/biocode-lims/wiki#reporting)
+1. [Submission](https://github.com/biocodellc/biocode-lims/wiki#submission)
+1. [Developer/Release Instructions](https://github.com/biocodellc/biocode-lims/wiki#developerrelease-instructions)
 
 # Downloading
 
@@ -54,6 +58,12 @@ the community, you can email <support@mooreabiocode.org>
   * [Trimming](Trimming) - Trim low quality data and primers from the ends of your sequences.
   * [Mark as Pass/Fail](Mark-as-Pass-Fail) - Mark sequences as having passed or failed in the LIMS
   * [Assembly] - Assembling the prepared reads into contigs.
+
+# Analysis
+
+# Reporting
+
+# Submission
 
 # Developer/Release Instructions
   * [Release Checklist](Release-Checklist)
