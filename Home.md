@@ -67,3 +67,6 @@ the community, you can email <support@mooreabiocode.org>
 
 # Developer/Release Instructions
   * [Release Checklist](Release-Checklist)
+
+# LIMS Server
+This repository contains the code to run the LIMS Server.  Additional information can be found on the [LIMS Server wiki page](LIMS-server)
