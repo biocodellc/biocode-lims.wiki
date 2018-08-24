@@ -67,6 +67,8 @@ the community, you can email <support@mooreabiocode.org>
   * [Verify Taxonomy And Loci](Verify-Taxonomy-And-Loci) - Use BLAST to check the taxonomy of your sequences.
 
 # Reporting
+  * [Collating Workflows](Collating-Workflows) - Workflows can be combined into summary views for project managers and troubleshooters.
+  * [Generating Reports Charts](Generating+Reports+Charts) - Tabular reports and charts can be generated from field and lab data.
 
 # Submission
 
