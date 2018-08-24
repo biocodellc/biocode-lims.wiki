@@ -8,8 +8,8 @@ Welcome to the home of the Moorea Biocode LIMS (Laboratory Information Managemen
 1. [Analysis](https://github.com/biocodellc/biocode-lims/wiki#analysis)
 1. [Reporting](https://github.com/biocodellc/biocode-lims/wiki#reporting)
 1. [Submission](https://github.com/biocodellc/biocode-lims/wiki#submission)
-1. [LIMS Plugin Release Instructions](https://github.com/biocodellc/biocode-lims/wiki#LIMS-Plugin-Release-Instructions)
-1. [LIMS Server](https://github.com/biocodellc/biocode-lims/wiki#lims-server-
+1. [LIMS Plugin Release Instructions](LIMS Plugin Release Instructions)
+1. [LIMS Server](https://github.com/biocodellc/biocode-lims/wiki#lims-server)
 
 
 # Downloading
