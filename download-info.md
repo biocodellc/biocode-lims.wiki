@@ -35,5 +35,4 @@ correct version number by running:
 If you have problems or are unsure, please contact
 support@mooreabiocode.org
 
-  [The Biocode LIMS GitHub]: https://github.com/biocodellc/biocode-lims/releases
-  [The Geneious Website]: http://www.geneious.com/plugins
+
