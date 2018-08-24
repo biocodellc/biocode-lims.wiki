@@ -59,7 +59,7 @@ the community, you can email <support@mooreabiocode.org>
   * [Binning](Binning) - Group your traces/contigs based on overall quality to speed up the assembly workflow, and quickly identify problem sequences.
   * [Trimming](Trimming) - Trim low quality data and primers from the ends of your sequences.
   * [Mark as Pass/Fail](Mark-as-Pass-Fail) - Mark sequences as having passed or failed in the LIMS
-  * [Assembly] - Assembling the prepared reads into contigs.
+  * [Assembly](Assembly) - Assembling the prepared reads into contigs.
 
 # Analysis
   * [Viewing And Editing Contigs](Viewing-And-Editing-Contigs) - How to make base calls, edit gaps etc.
