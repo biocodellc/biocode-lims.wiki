@@ -8,8 +8,8 @@ Welcome to the home of the Moorea Biocode LIMS (Laboratory Information Managemen
 1. [Analysis](https://github.com/biocodellc/biocode-lims/wiki#analysis)
 1. [Reporting](https://github.com/biocodellc/biocode-lims/wiki#reporting)
 1. [Submission](https://github.com/biocodellc/biocode-lims/wiki#submission)
-1. [Developer/Release Instructions](https://github.com/biocodellc/biocode-lims/wiki#developerrelease-instructions)
-1. [LIMS Server](https://github.com/biocodellc/biocode-lims/wiki#lims-server)
+1. [LIMS Plugin Release Instructions](https://github.com/biocodellc/biocode-lims/wiki#LIMS-Plugin-Release-Instructions)
+1. [LIMS Server](https://github.com/biocodellc/biocode-lims/wiki#lims-server-
 
 
 # Downloading
@@ -67,8 +67,8 @@ the community, you can email <support@mooreabiocode.org>
 
 # Submission
 
-# Developer/Release Instructions
-  * [Release Checklist](Release-Checklist)
+# LIMS Plugin Release Instructions
+Instructions for developers working on release targets for the LIMS plugin are contained in a [release checklist](Release-Checklist).
 
 # LIMS Server
 This repository contains the code to run the LIMS Server. The LIMS server is a beta product that can ease connections to the LIMS database and act as an interface to a multi-purpose LIMS backend.  Additional information can be found on the [LIMS Server wiki page](LIMS-server)
