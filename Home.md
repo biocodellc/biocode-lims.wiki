@@ -1,10 +1,10 @@
 Welcome to the home of the Moorea Biocode LIMS (Laboratory Information Management) Software. The Biocode software comprises everything you need to manage your lab and sequence analysis workflows. This wiki serves both as a repository for the plugins themselves (with release notes and links to downloads), and an extensive online manual. You can download the plugin by following the Getting Started instructions in the green section on the right. If you run into trouble, or want to unlock the full power of the LIMS, read through the blue manual section on the right hand side. See www.mooreabiocode.org for details of the Moorea Biocode Project.
 
 # Table of Contents
-1. [Download](#Downloading)
-1. [Getting Help](#Getting-Help)
-1. [LIMS](#LIMS)
-1. [Assembly](#Assembly)
+1. [Downloading](https://github.com/biocodellc/biocode-lims/wiki#downloading)
+1. [Getting Help](https://github.com/biocodellc/biocode-lims/wiki#getting-help)
+1. [LIMS](https://github.com/biocodellc/biocode-lims/wiki#lims)
+1. [Assembly](https://github.com/biocodellc/biocode-lims/wiki#assembly)
 
 # Downloading
 
