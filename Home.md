@@ -68,7 +68,7 @@ the community, you can email <support@mooreabiocode.org>
 
 # Reporting
   * [Collating Workflows](Collating-Workflows) - Workflows can be combined into summary views for project managers and troubleshooters.
-  * [Generating Reports Charts](Generating+Reports+Charts) - Tabular reports and charts can be generated from field and lab data.
+  * [Generating Reports Charts](Reporting) - Tabular reports and charts can be generated from field and lab data.
 
 # Submission
 
