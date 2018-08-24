@@ -1,5 +1,16 @@
 Welcome to the home of the Moorea Biocode LIMS (Laboratory Information Management) Software. The Biocode software comprises everything you need to manage your lab and sequence analysis workflows. This wiki serves both as a repository for the plugins themselves (with release notes and links to downloads), and an extensive online manual. You can download the plugin by following the Getting Started instructions in the green section on the right. If you run into trouble, or want to unlock the full power of the LIMS, read through the blue manual section on the right hand side. See www.mooreabiocode.org for details of the Moorea Biocode Project.
 
+# Downloading
+
+By downloading and installing these plugins, you agree to the [terms of use](terms-of-use).  Additional information on downloading and setting up the LIMS plugin can be found [here](download-info).
+
+  * All releases of the LIMS plugin can be downloaded from:  [The Biocode LIMS GitHub]
+  * For the Genbank Submission Plugin, please visit [The Geneious Website]
+
+  [The Biocode LIMS GitHub]: https://github.com/biocodellc/biocode-lims/releases
+  [The Geneious Website]: http://www.geneious.com/plugins
+
+
 # Getting Help
 The Biocode plugins are complex, and while learning how to use them can
 seem like a daunting task, help is available. Your first port of call
@@ -18,15 +29,6 @@ the community, you can email <support@mooreabiocode.org>
 
   [introduction video]: http://assets.geneious.com/demonstrations/biocode.html
 
-# Downloading
-
-By downloading and installing these plugins, you agree to the [terms of use](terms-of-use).  Additional information on downloading and setting up the LIMS plugin can be found [here](download-info).
-
-  * All releases of the LIMS plugin can be downloaded from:  [The Biocode LIMS GitHub]
-  * For the Genbank Submission Plugin, please visit [The Geneious Website]
-
-  [The Biocode LIMS GitHub]: https://github.com/biocodellc/biocode-lims/releases
-  [The Geneious Website]: http://www.geneious.com/plugins
 
 
 # LIMS
