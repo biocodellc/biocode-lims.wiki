@@ -14,7 +14,7 @@ reactions)
 
 ### Creating a plate from an existing document
 
-<img src="new_reaction.png" title="fig:The new Reaction dialog, showing the creation of a new Extraction plate from an existing document." alt="The new Reaction dialog, showing the creation of a new Extraction plate from an existing document." width="200" />
+![](http://software.mooreabiocode.org/index.php?title=File:Advanced_search.png)
 Geneious can use an existing plate as a guide for creating a new plate,
 so that the genetic material in each well of the new plate corresponds
 to the genetic material in the existing plate. To do this, select a
