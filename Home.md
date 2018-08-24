@@ -62,6 +62,9 @@ the community, you can email <support@mooreabiocode.org>
   * [Assembly] - Assembling the prepared reads into contigs.
 
 # Analysis
+  * [Viewing And Editing Contigs](Viewing-And-Editing-Contigs) - How to make base calls, edit gaps etc.
+  * [Alignment Of Consensus Sequences](Alignment-Of-Consensus-Sequences) - Directly compare your contigs by aligning their consensus sequences.
+  * [Verify Taxonomy And Loci](Verify-Taxonomy-And-Loci) - Use BLAST to check the taxonomy of your sequences.
 
 # Reporting
 
