@@ -71,6 +71,7 @@ the community, you can email <support@mooreabiocode.org>
   * [Generating Reports Charts](Reporting) - Tabular reports and charts can be generated from field and lab data.
 
 # Submission
+  * [Preparing your documents for submission)(Preparing-your-documents-for-submission)
 
 # LIMS Plugin Release Instructions
 Instructions for developers working on release targets for the LIMS plugin are contained in a [release checklist](Release-Checklist).
