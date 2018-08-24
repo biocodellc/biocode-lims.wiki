@@ -18,6 +18,72 @@ the community, you can email <support@mooreabiocode.org>
 
   [introduction video]: http://assets.geneious.com/demonstrations/biocode.html
 
+# Downloading
+By downloading and installing these plugins, you agree to the following
+terms:
+
+<div style="border:1px solid #aaa; padding: 10px;">
+<font face="serif" style="color:#a00"><b>THIS SOFTWARE IS PROVIDED "AS
+IS" AND ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</b></font>
+
+</div>
+'''All releases of the LIMS plugin can be downloaded from: '''
+
+<font size="5">[The Biocode LIMS GitHub]</font>
+
+**For the Genbank Submission Plugin, please visit**
+
+<font size="5">[The Geneious Website]</font>
+
+Database Schema Scripts
+-----------------------
+
+#### Current
+
+If you want to use the LIMS plugin with a MySQL database, you will need
+the the following database creation script.
+
+Version 11.0 (Current):
+<http://assets.geneious.com/plugins/biocode/labbench_11.0_mysql.sql>
+
+#### Updates
+
+If you have been using the previous version of the plugin with a MySQL
+database, you may need to upgrade it. If the plugin tells you that your
+database version is out of date, then you can upgrade it with the
+following database upgrade scripts.
+
+The scripts must be executed in order. Start at the version which
+mentions your current database version. For example if you are running
+version 9, then you only need to run upgrade\_9\_mysql.sql. If you need
+help, please contact support@mooreabiocode.org.
+
+<http://assets.geneious.com/plugins/biocode/upgrade_9.1_mysql.sql>  
+<http://assets.geneious.com/plugins/biocode/upgrade_9_mysql.sql>  
+<http://assets.geneious.com/plugins/biocode/upgrade_8_mysql.sql>  
+
+#### Beta Version
+
+If you have been using either the 2.9.x beta or the 2.99.x beta versions
+then you may have already been using the latest schema and can set the
+correct version number by running:
+<http://assets.geneious.com/plugins/biocode/upgrade_9.2_sqlite.sql>
+
+If you have problems or are unsure, please contact
+support@mooreabiocode.org
+
+  [The Biocode LIMS GitHub]: https://github.com/biocodellc/biocode-lims/releases
+  [The Geneious Website]: http://www.geneious.com/plugins
+
 # LIMS
   * [Key Concepts](Key-Concepts) - Key concepts that you need to know before using the biocode plugin.
   * [Workflows](Workflows) - It is important that you understand how workflows work before entering data.
