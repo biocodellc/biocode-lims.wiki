@@ -1,4 +1,4 @@
-1. Check version number has been incremented in BiocodePlugin.java and the release_notes.txt has been updated
+1. Check version number has been incremented in BiocodePlugin.java, release_notes.txt, and build.gradle has been updated
 1. Make sure minimum API version is correct
 1. Check readme is up to date
 1. Test the build of the plugin by following the instructions in the Biocode LIMS Demo Script (Biocode Demo Script.doc) from the Biocode Demo using the oldest and newest versions of Geneious that support the build (see API versions).  Remember to build the plugin again if you have committed anything to it.
