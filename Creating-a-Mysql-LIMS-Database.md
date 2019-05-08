@@ -7,6 +7,7 @@ If you want to use the LIMS plugin with a MySQL database, you will need
 the the following database creation script.
 
 Version 11.0 (Current):
+
 <https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/doc/labbench_11.0_mysql.sql>
 
 #### Updates
