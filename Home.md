@@ -38,6 +38,8 @@ If you have and questions or suggestions that you don't want to post to the comm
   * [Collating Workflows](Collating-Workflows) - Workflows can be combined into summary views for project managers and troubleshooters.
   * [Printing](Printing)- All views of the LIMS data are fully printable. This section explains how to get the most out of printing.
   * [Export](Export) - The biocode plugin supports exporting plates and summary views to excel, as well as a selection of other formats.
+  * [Creating-a-Mysql-LIMS-Database](Creating-a-Mysql-LIMS-Database) Information on creating a shared mysql database to store your LIMS data.
+
   
 # Assembly
 
