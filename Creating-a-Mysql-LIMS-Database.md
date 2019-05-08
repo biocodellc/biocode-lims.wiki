@@ -1,4 +1,4 @@
-Database Schema Scripts
+Creating a Mysql LIMS Database
 -----------------------
 
 #### Current
