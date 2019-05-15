@@ -21,8 +21,6 @@ By downloading and installing these plugins, you agree to the [terms of use](ter
 # Getting Help
 The Biocode LIMS plugin is complex, and while learning how to use it can seem like a daunting task, help is available. Your first port of call should be the [introduction video](http://assets.geneious.com/demonstrations/biocode.html), which walks you through the plugins. You can find a more detailed reference in the manual (available on the right of this page), and a list of frequently asked questions below.
 
-A user community, and technical support is available from <http://connect.barcodeoflife.org/group/lims>.  Here, you can engage with the wider community, get help from experienced users, and make suggestions about how to improve the plugins.
-
 If you have and questions or suggestions that you don't want to post to the community, you can email <support@mooreabiocode.org>
 
 # LIMS
