@@ -19,7 +19,7 @@ By downloading and installing these plugins, you agree to the [terms of use](ter
   * For the Genbank Submission Plugin, please visit the [Geneious Genbank Submission Plugin homepage](https://www.geneious.com/plugins/genbank-submission-plugin/)
 
 # Getting Help
-The Biocode LIMS plugin is complex, and while learning how to use it can seem like a daunting task, help is available. Your first port of call should be the [introduction video](http://assets.geneious.com/demonstrations/biocode.html), which walks you through the plugins. You can find a more detailed reference in the manual (available on the right of this page), and a list of frequently asked questions below.
+The Biocode LIMS plugin is complex, and while learning how to use it can seem like a daunting task, help is available. Your first port of call should be the [introduction video](http://assets.geneious.com/demonstrations/biocode.html), which walks you through how to use the Biocode LIMS plugin. 
 
 If you have and questions or suggestions that you don't want to post to the community, you can email <support@mooreabiocode.org>
 
