@@ -8,7 +8,7 @@ Welcome to the home of the Biocode LIMS (Laboratory Information Management) Soft
 1. [Analysis](https://github.com/biocodellc/biocode-lims/wiki#analysis)
 1. [Reporting](https://github.com/biocodellc/biocode-lims/wiki#reporting)
 1. [Submission](https://github.com/biocodellc/biocode-lims/wiki#submission)
-1. [FIMS Annotation](https://github.com/biocodellc/biocode-lims/wiki#FIMS-Annotation)
+1. [FIMS Annotation](https://github.com/biocodellc/biocode-lims/wiki#fims-annotation)
 1. [LIMS Plugin Release Instructions](https://github.com/biocodellc/biocode-lims/wiki#lims-plugin-release-instructions)
 1. [LIMS Server](https://github.com/biocodellc/biocode-lims/wiki#lims-server)
 
@@ -57,6 +57,9 @@ If you have and questions or suggestions that you don't want to post to the comm
   * [Preparing your documents for submission](Preparing-your-documents-for-submission) - Make sure your sequences are correctly annotated.
   * [Genbank submission](Genbank-submission) - Submit your sequences.
   * [Mark as submitted](Mark-as-submitted)  - Mark your sequences as being submitted in the LIMS.
+
+# FIMS Annotation
+  * [Instructions for Annotating with FIMS Data](FIMS-Annotation) - Annotating with FIMS Data.
 
 # LIMS Plugin Release Instructions
 Instructions for developers working on release targets for the LIMS plugin are contained in a [release checklist](Release-Checklist).
