@@ -8,7 +8,7 @@ Welcome to the home of the Biocode LIMS (Laboratory Information Management) Soft
 1. [Analysis](https://github.com/biocodellc/biocode-lims/wiki#analysis)
 1. [Reporting](https://github.com/biocodellc/biocode-lims/wiki#reporting)
 1. [Submission](https://github.com/biocodellc/biocode-lims/wiki#submission)
-1. [FIMS Annotation](https://github.com/biocodellc/biocode-lims/wiki#fimsannotation)
+1. [FIMS Annotation](https://github.com/biocodellc/biocode-lims/wiki#FIMS-Annotation)
 1. [LIMS Plugin Release Instructions](https://github.com/biocodellc/biocode-lims/wiki#lims-plugin-release-instructions)
 1. [LIMS Server](https://github.com/biocodellc/biocode-lims/wiki#lims-server)
 
