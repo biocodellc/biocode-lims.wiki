@@ -2,9 +2,11 @@ This page offers general guidance on annotating with FIMS data.
 
 ## How to annotate using FIMS data.
 
-There are multiple options for annotating the LIMS with FIMS data.
+Before you can annotate with FIMS data you will need to LOGIN to the Biocode plugin.  Right click or Control Click (Mac) on the Biocode Plugin option on the menu to login.  **Note that you MUST select "Include Public Projects" when selecting the GEOME option if you want to query on projects that are public (and that are not a member of). **
 
-In the Biocode drop-down, there is both “Annotate with FIMS/LIMS Data” and “Annotate with FIMS Data Only”.   Since the FIMS usually contains the most current metadata, we want to choose “Annotate with FIMS Data Only”.   
+Once you are logged in you can begin to annotate.  
+
+Click the Biocode Logo on the top menu and select “Annotate with FIMS/LIMS Data” and “Annotate with FIMS Data Only”.   Since the FIMS usually contains the most current metadata, we want to choose “Annotate with FIMS Data Only”.   
 
 After selecting “Annotate with FIMS Data Only”, there are three options for annotating (and which may change to just a single option later).  Choose the option at the top, which states “You should use a field which is unique for each tissue, or Geneious will choose the first tissue that matches”.
 
