@@ -22,5 +22,7 @@ I would recommend using the name of the tissueID itself to match, put it in the 
 In the above case, the tissueID is “P12_E01_1450563”.
 If you name your data properly, and use the annotation function as described above, it will work.
 
+Use the "batch rename" function to easily name your files and update your name annotation to a set standard that works for you.
+
 ## Troubleshooting tip:
 If a sequence fails to annotate, you may see an incorrect lineage.  For example, if you look at the lineage you will see that under “De Novo” in the lineage tab, you may see a child called “Unused Reads” and then under “Unused Reads” another document called De Novo which if you click on you will see the documents we want.  To fix this, you will need to change lineage structure to remove the “Unused Reads”.  
