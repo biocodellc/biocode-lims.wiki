@@ -1,5 +1,5 @@
 <img src="images/Consensus_align.png" title="fig:An example consensus alignment view." alt="An example consensus alignment view." width="200" />
-![Alt attribute text Here](/wiki/images/Consensus_align.png)
+![Alt attribute text Here](/images/Consensus_align.png)
 An extremely useful tool in checking and correcting assembly results is
 an alignment of consensus sequences. This can also be done using
 Geneious. To create an alignment of consensus sequences select all of
