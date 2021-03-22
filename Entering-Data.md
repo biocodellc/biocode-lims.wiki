@@ -26,7 +26,7 @@ plate), then only the extraction id's will be copied across.
 
 ### Converting between 96 and 384 well plates
 
-![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/96_to_34.png)
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/96_to_384.png)
 
 *fig: A figure shwoing the way four 96 well plates are converted into a single 384 plate well plate*
 It is possible to create a new 384 well plate from a group of 96 well
@@ -55,7 +55,7 @@ select your reactions.
 The Plate Editor
 ================
 
-![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Plate_viewer.png)
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Plate_editor.jpg)
 
 *fig: The plate editor with a custom color scheme. Displaying extraction id, primers in both diretions, and reaction cocktail*
 
