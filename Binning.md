@@ -1,4 +1,7 @@
-<img src="Binning_table.png" title="fig:The Genenious document table, showing the bin field, and other useful quality measures." alt="The Genenious document table, showing the bin field, and other useful quality measures." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Binning_table.png)
+
+*fig: The Genious document table, showing the bin field, and other useful quality measures*
+
 "Binning" is used to group contigs and reads into three categories
 (High, Medium and Low) based on various measures of quality *(see
 **Binning Parameters** below)*. It's purpose is to speed up processing
@@ -17,7 +20,11 @@ header *(see figure)*.
 Binning Parameters
 ------------------
 
-<img src="Binning_parameters.png" title="fig:The Binning Parameters dialog." alt="The Binning Parameters dialog." width="200" />
+
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Binning_parameters.png)
+
+*fig: The Binning Parameters Dialog*
+
 The binning parameters tell Geneious what the cut off points are for
 each of the bins. The binning parameters cover metrics such as the
 percentages of high and low quality bases in your sequences, sequence

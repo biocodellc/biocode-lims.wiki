@@ -16,7 +16,10 @@ documentation for a full overview of searching.
 Summary Views
 -------------
 
-<img src="Primer_overview.png" title="fig:The primer overview view" alt="The primer overview view" width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Primer_overview.png)
+
+*fig: The primer overview*
+
 Each of these summary table views allows you to display fields from your
 [FIMS] alongside the primer data. Just right click on the table header
 to see what fields you can choose from. Your most recent selection of
@@ -31,7 +34,10 @@ workflow, as well as what primers were tried.
 
 ### Locus Overview
 
-<img src="Locus_summary.png" title="fig:The Locus overview view" alt="The Locus overview view" width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Locus_summary.png)
+
+*fig: The Locus overview*
+
 This view shows PCR and Sequencing information like the **Primer
 Overview**, but displays it in a locus-centric manner, with each locus
 being given its own column in the view. This is the most useful summary

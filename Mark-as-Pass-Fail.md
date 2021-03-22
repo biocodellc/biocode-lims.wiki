@@ -1,4 +1,8 @@
-<img src="Mark_as_pass.png" title="fig:Marking a group of assemblies as &quot;passed&quot;" alt="Marking a group of assemblies as &quot;passed&quot;" width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Mark_as_pass.png)
+
+*fig: Marking a group of assembles as passed*
+
+
 When sequencing results are not high enough quality to produce a
 satisfactory consensus sequence then you can mark the sequencing
 reaction in the LIMS as failed so that they can be re-run. Conversely

@@ -1,4 +1,7 @@
-<img src="Contig_view.png" title="fig:A sample contig view in Geneious (showing two levels of zoom)" alt="A sample contig view in Geneious (showing two levels of zoom)" width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Contig_view.png)
+
+*fig: A sample contig view in Geneious*
+
 As with the reads, contigs are each assigned a bin based on various
 quality criteria. This gives an initial measure of quality. You may
 decide to assume High bin contigs don't need to be looked at but Medium

@@ -1,4 +1,7 @@
-<img src="Trimming.png" title="fig:The Geneious trimming dialog." alt="The Geneious trimming dialog." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Trimming.png)
+
+*fig: The Geneious trimming dialog*
+
 Trimming sequences in Geneious is a little bit different from how
 trimming has traditionally worked. Instead of permanently deleting
 trimmed regions from the sequences, Geneious graphically annotates the

@@ -1,4 +1,7 @@
-<img src="Verify_taxonomy.png" title="fig:A sample verify taxonomy table." alt="A sample verify taxonomy table." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Verify_taxonomy.png)
+
+*fig: A sample verify taxonomy table*
+
 To help verify whether the correct sample has been sequenced and that
 the assigned taxonomy is accurate Geneious can run a specialized batch
 BLAST search for the sequencing results. This can be run on any

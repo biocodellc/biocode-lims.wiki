@@ -1,6 +1,3 @@
-<img src="Reporting_icon.PNG" title="fig:The reporting icon" alt="The reporting icon" width="200" />
-<img src="Reporting_screen.PNG" title="fig:The main reporting screen" alt="The main reporting screen" width="200" />
-<img src="New_report.PNG" title="fig:An example report" alt="An example report" width="200" />
 The Biocode LIMS plugin can generate a number of useful reports on
 progress and performance by comparing data across both your lab and
 field databases. The reporting service can be accessed by clicking the

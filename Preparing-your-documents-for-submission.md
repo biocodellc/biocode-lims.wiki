@@ -22,7 +22,10 @@ Trace Archive] to prepare your traces.
 Attaching data to your sequences
 --------------------------------
 
-<img src="Notes.png" title="fig:The Document Notes tab, from a group of selected contig documents (showing primer information attached)." alt="The Document Notes tab, from a group of selected contig documents (showing primer information attached)." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Notes.jpg)
+
+*fig: The Document Notes tab*
+
 The easiest way to attach data to your sequences is to include it in
 your FIMS database. That way when you download the traces from LIMS (or
 annotate the sequences with FIMS/LIMS data), the information will be

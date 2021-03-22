@@ -1,4 +1,7 @@
-<img src="Assembly.png" title="fig:The assembly options." alt="The assembly options." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Assembly.png)
+
+*fig: The assembly options*
+
 Assembly of all pairs of reads is done in one step using "assemble by
 name". To do this, select all of the reads you are going to assemble
 then click Assembly in the toolbar. Below is a step-by-step description
@@ -42,7 +45,10 @@ are kept separate.
 The Assembly Report
 -------------------
 
-<img src="Assembly_report.png" title="fig:The assembly report (showing assembled and unassembled reads)." alt="The assembly report (showing assembled and unassembled reads)." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Assembly_report.png)
+
+*fig: The assembly report*
+
 The assembly report is a record of which reads were assembled
 successfully and which failed. This can be printed out if desired.
 

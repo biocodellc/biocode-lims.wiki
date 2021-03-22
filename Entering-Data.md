@@ -26,7 +26,9 @@ plate), then only the extraction id's will be copied across.
 
 ### Converting between 96 and 384 well plates
 
-<img src="96_to_384.png" title="fig:A figure showing the way four 96 well plates are converted into a single 384 well plate." alt="A figure showing the way four 96 well plates are converted into a single 384 well plate." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/96_to_34.png)
+
+*fig: A figure shwoing the way four 96 well plates are converted into a single 384 plate well plate*
 It is possible to create a new 384 well plate from a group of 96 well
 plates, and to create a group of 96 well plates from a 384 well plate.
 Each 96 well plate corresponds to one quadrant in the 384 well plate
@@ -38,7 +40,9 @@ choose to which quadrant each 96 well plate corresponds.
 
 ### Cherry Picking
 
-<img src="cherry_picking.png" title="fig:An example of cherry picking a new PCR plate from failed mollusc sequences in the selected plates." alt="An example of cherry picking a new PCR plate from failed mollusc sequences in the selected plates." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/cherry_picking.png)
+
+*fig: An example of cherry picking a new PCR plate from failed mollus sequences in the selected plates*
 The Cherry Picking function allows you to select reactions from one or
 more plates, based on criteria that you specify (e.g. failed reactions,
 or genes of a particular taxonomy). You can use these selected reactions
@@ -51,7 +55,10 @@ select your reactions.
 The Plate Editor
 ================
 
-<img src="Plate_viewer.png" title="fig:The plate editor with a custom color scheme. Displaying extraction id, primers in both directions, and reaction cocktail" alt="The plate editor with a custom color scheme. Displaying extraction id, primers in both directions, and reaction cocktail" width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Plate_viewer.png)
+
+*fig: The plate editor with a custom color scheme. Displaying extraction id, primers in both diretions, and reaction cocktail*
+
 The plate editor is a customizable viewer and editor for your plate
 documents. It is shown both when creating new plates, and when viewing
 existing plates in the database. You can select wells in the plate by
@@ -98,7 +105,10 @@ Geneious as documents by clicking '''Import Sequence(s) into Geneious.
 
 ### Bulk Adding traces
 
-<img src="Bulk_add_traces.png" title="fig:The bulk-add-traces dialog." alt="The bulk-add-traces dialog." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Bulk_add_traces.png)
+
+*fig: The bulk add traces dialog*
+
 You can attach trace files to the wells of your sequencing plates. The
 traces can be downloaded into Geneious, and will have all FIMS and LIMS
 metadata preattached, ready for assembly *(see [Importing Trace Data])*.

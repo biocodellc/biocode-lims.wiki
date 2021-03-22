@@ -5,7 +5,10 @@ folder, select File &gt; New Folder... from the menu.
 Downloading Traces from LIMS
 ----------------------------
 
-<img src="Download_traces.png" title="fig:An example of downloading two sequencing plates (one for each direction)." alt="An example of downloading two sequencing plates (one for each direction)." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Download_traces.png)
+
+*fig: An example of downloading two sequencing plates (one for each direction)*
+
 The easiest way to import your traces into Geneious is to download them
 directly from the LIMS database (if you have previously attached your
 trace files to a sequencing plate). This is the best way to import

@@ -9,7 +9,10 @@ to get started:
 Preparing your submission
 -------------------------
 
-<img src="Genbank_submission.png" title="fig:The Genbank Submission options. The consensus and traces tabs may or may not be displayed, depending on your selected documents." alt="The Genbank Submission options. The consensus and traces tabs may or may not be displayed, depending on your selected documents." width="200" />
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Genbank_submission.png)
+
+*fig: The Genbank Submission options*
+
 If you did not install the genbank submission plugin when you set up the
 biocode plugin, do so now. Once the plugin is installed, select the
 contigs and/or sequences that you want to submit to genbank, and click
@@ -75,7 +78,11 @@ attach to your submission.
 Validation and submission
 -------------------------
 
-<img src="Genbank_validation.png" title="fig:The Genbank validation dialog." alt="The Genbank validation dialog." width="200" />
+
+![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Genbank_validation.png)
+
+*fig: The Genbank validation dialog*
+
 You have a choice of either generating a submission file, or uploading
 the submission directly to NCBI (you will need a BankIT and FTP account
 to do this). You can make your choice at the top of the submission
