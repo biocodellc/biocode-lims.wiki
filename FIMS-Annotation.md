@@ -1,12 +1,12 @@
 This page offers general guidance on annotating with FIMS data.  
 
-## How to annotate using FIMS data.
+## How to annotate using FIMS / GEOME
 
 ![](https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/wiki_images/Field_Login.png)
 
 *fig: The Biocode FIMS Login*
 
-Before you can annotate with FIMS data you will need to LOGIN to the Biocode plugin.  Right click or Control Click (Mac) on the Biocode Plugin option on the menu to login.  **Note that you MUST select "Include Public Projects" when selecting the GEOME option if you want to query on projects that are public (and that are not a member of). **
+Before you can annotate with FIMS data you will need to LOGIN to the Biocode plugin.  Right click or Control Click (Mac) on the Biocode Plugin option on the menu to login.  **Note that you MUST select "Include Public Projects" when selecting the GEOME option if you want to query on projects that are public (and that are not a member of). **  You have the option of annotating with an Excel Spreadsheet of LIMS data, a custom Mysql database, or GEOME.
 
 Once you are logged in you can begin to annotate.  
 
