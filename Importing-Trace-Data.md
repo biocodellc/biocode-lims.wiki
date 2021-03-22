@@ -94,7 +94,7 @@ Forward Read" with a value of true or false.
 <td><p><strong>Tip:</strong> You can use Edit &gt; Batch Rename... to add <em>_F</em> or <em>_R</em> to the names of your reads if the names don't have any indication of direction <em>(not required)</em></p></td>
 </tr>
 <tr class="odd">
-<td><p><img src="Search_box.png" title="fig:Search_box.png" alt="Search_box.png" /> <strong>Tip:</strong> If you have imported both forward and reverse reads in to Geneious before setting read direction you can use Search or Filter in the top right corner of the Geneious window to locate a particular direction of read based on names.</p></td>
+<td><p> If you have imported both forward and reverse reads in to Geneious before setting read direction you can use Search or Filter in the top right corner of the Geneious window to locate a particular direction of read based on names.</p></td>
 </tr>
 </tbody>
 </table>
@@ -102,6 +102,7 @@ Forward Read" with a value of true or false.
 ### Annotating with FIMS/LIMS data
 
 <img src="Annotate_with_fims.png" title="fig:You can either enter a forward and reverse plate, or you can use the annotated plate and well if you are updating sequences you have previously annotated." alt="You can either enter a forward and reverse plate, or you can use the annotated plate and well if you are updating sequences you have previously annotated." width="200" />
+
 To aid downstream analysis and submission it is extremely useful to
 annotate sequences with the associated data from the FIMS. This must be
 done pre-assembly (with the reads) because forward and reverse reads can
