@@ -1,4 +1,6 @@
-Welcome to the home of the Biocode LIMS (Laboratory Information Management) Software. The Biocode LIMS software operates as a plugin to the [Geneious software](https://www.geneious.com/) and comprises everything you need to manage your lab and sequence analysis workflows. This wiki serves both as a repository for the plugins themselves (with release notes and links to downloads), and an extensive online manual. You can download the plugin by jumping to the [Downloading section](https://github.com/biocodellc/biocode-lims/wiki#downloading) below.  
+Welcome to the home of the Biocode LIMS (Laboratory Information Management) Software. The Biocode LIMS software operates as a plugin to the [Geneious software](https://www.geneious.com/) and comprises everything you need to manage your lab and sequence analysis workflows. This wiki serves both as a repository for the plugins themselves (with release notes and links to downloads), and an extensive online manual. You can download the plugin by jumping to the [Downloading section](https://github.com/biocodellc/biocode-lims/wiki#downloading) below.
+
+You can also learn about the Biocode LIMS by reading the [Laboratory Information Management Systems for DNA Barcoding article published in Methods In Molecular Biology](https://www.researchgate.net/publication/225287513_Laboratory_Information_Management_Systems_for_DNA_Barcoding)   
 
 # Table of Contents
 1. [Downloading](https://github.com/biocodellc/biocode-lims/wiki#downloading)
