@@ -7,8 +7,9 @@ When sequencing results are not high enough quality to produce a
 satisfactory consensus sequence then you can mark the sequencing
 reaction in the LIMS as failed so that they can be re-run. Conversely
 they can be marked as passed so that administrators know that sequencing
-was a success and a consensus sequence is available. Marking as
-pass/fail can be done at any step throughout the assembly pipeline, and
+was a success and a consensus sequence is available.  You may also mark a
+sequence as Tentative if there are others issues, such as taxonomy which requires cleanup. Marking as
+pass/fail/tentative can be done at any step throughout the assembly pipeline, and
 this wiki will mention when the best times are to do so.
 
 <table>
