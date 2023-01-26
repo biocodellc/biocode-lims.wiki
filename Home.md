@@ -21,6 +21,8 @@ By downloading and installing these plugins, you agree to the [terms of use](ter
   * All releases of the LIMS plugin can be downloaded from our [releases page](https://github.com/biocodellc/biocode-lims/releases)
   * For the Genbank Submission Plugin, please visit the [Geneious Genbank Submission Plugin homepage](https://www.geneious.com/plugins/genbank-submission-plugin/)
 
+You may want to be notified of up to date versions of the Biocode Plugin.  You can choose to update your Geneious environment to be notified of updates to the biocode plugin by following the instructions at: https://assets.geneious.com/manual/2022.0/static/GeneiousManualse106.html to point to the XML file at https://raw.githubusercontent.com/biocodellc/biocode-lims/develop/DownloadablePlugins.xml
+
 # Getting Help
 The Biocode LIMS plugin is complex, and while learning how to use it can seem like a daunting task, help is available. Your first port of call should be the [introduction video](http://assets.geneious.com/demonstrations/biocode.html), which walks you through how to use the Biocode LIMS plugin. 
 
