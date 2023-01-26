@@ -4,6 +4,7 @@ You can also learn about the Biocode LIMS by reading the [Laboratory Information
 
 # Table of Contents
 1. [Downloading](https://github.com/biocodellc/biocode-lims/wiki#downloading)
+1. [Automatic Updates](https://github.com/biocodellc/biocode-lims/wiki#automatic-updates)
 1. [Getting Help](https://github.com/biocodellc/biocode-lims/wiki#getting-help)
 1. [LIMS](https://github.com/biocodellc/biocode-lims/wiki#lims)
 1. [Assembly](https://github.com/biocodellc/biocode-lims/wiki#assembly)
@@ -21,7 +22,7 @@ By downloading and installing these plugins, you agree to the [terms of use](ter
   * All releases of the LIMS plugin can be downloaded from our [releases page](https://github.com/biocodellc/biocode-lims/releases)
   * For the Genbank Submission Plugin, please visit the [Geneious Genbank Submission Plugin homepage](https://www.geneious.com/plugins/genbank-submission-plugin/)
 
-# Setting up automatic update notifications for the Biocode Plugin
+# Automatic Updates
 You will want to be notified when the Biocode Plugin is updated so you can stay on top of bug and feature improvements to the plugin 
 In Geneious, Go to Tools → Preferences → General, and click “Advanced…”. Look for the advanced preference CustomPluginXmlUrl. Select it, click Edit and enter the  following address:
 
