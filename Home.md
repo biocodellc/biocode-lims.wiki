@@ -33,7 +33,7 @@ You will need to restart Geneious for your changes to take affect.  The next tim
 # Getting Help
 The Biocode LIMS plugin is complex, and while learning how to use it can seem like a daunting task, help is available. Your first port of call should be the [introduction video](http://assets.geneious.com/demonstrations/biocode.html), which walks you through how to use the Biocode LIMS plugin. 
 
-If you have and questions or suggestions that you don't want to post to the community, you can email <support@mooreabiocode.org>
+If you have and questions or suggestions that you don't want to post to the community, you can email <geome.help@gmail.com>
 
 # LIMS
   * [Key Concepts](Key-Concepts) - Key concepts that you need to know before using the biocode plugin.
