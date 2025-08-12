@@ -81,6 +81,7 @@ If you have and questions or suggestions that you don't want to post to the comm
 1. Update PluginVersions.xml and then upload it (location TBD)
 1. Merge the release branch into master and develop.  If release notes and version number are overridden in the develop branch by the merge you will have to restore them.
 1. Update version number for next release in the release branch.  This should be done only after merging the branch into master.
+
 [Visit Releases](releases)
 
 # LIMS Server
