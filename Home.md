@@ -82,7 +82,7 @@ If you have and questions or suggestions that you don't want to post to the comm
 1. Merge the release branch into master and develop.  If release notes and version number are overridden in the develop branch by the merge you will have to restore them.
 1. Update version number for next release in the release branch.  This should be done only after merging the branch into master.
 
-[Visit Releases](releases)
+[Visit Releases](https://github.com/biocodellc/biocode-lims/releases)
 
 # LIMS Server
 This repository contains the code to run the LIMS Server. The LIMS server is a beta product that can ease connections to the LIMS database and act as an interface to a multi-purpose LIMS backend.  Additional information can be found on the [LIMS Server wiki page](LIMS-server)
